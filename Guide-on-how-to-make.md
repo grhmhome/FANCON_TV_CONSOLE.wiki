@@ -1,4 +1,4 @@
-Here is a guide on how to make a TV console. The instructions below are meant for Pico8 [https://www.lexaloffle.com/]
+Here is a guide on how to make a TV console. The instructions below are meant for Pico8 and this guide assumes you know how to use the Linux terminal. I might add a more beginner friendly tutorial later. [https://www.lexaloffle.com/]
 
 
 # Parts list:
